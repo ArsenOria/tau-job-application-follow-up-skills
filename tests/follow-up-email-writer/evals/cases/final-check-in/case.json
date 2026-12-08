@@ -1,0 +1,7 @@
+{
+  "script": "skills/follow-up-email-writer/scripts/write_follow_up.py",
+  "args": [
+    "application.json"
+  ],
+  "expected": "expected.md"
+}

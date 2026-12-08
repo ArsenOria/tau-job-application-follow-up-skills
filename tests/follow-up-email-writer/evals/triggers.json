@@ -1,0 +1,13 @@
+{
+  "should_trigger": [
+    "I applied for Product Analyst at Juniper Metric on Monday. Draft a follow-up email about that application.",
+    "Draft a thank-you for my Support Lead interview yesterday with Jordan.",
+    "Write my final check-in for the Data Analyst application after one unanswered follow-up.",
+    "Help me write an email asking for two extra days to respond to this written offer."
+  ],
+  "should_not_trigger": [
+    "Which applications in my CSV tracker are due for a follow-up?",
+    "Write a cold email to a manager I have never contacted about an unposted job.",
+    "What date should I follow up about my application?"
+  ]
+}

@@ -1,0 +1,1 @@
+Use the follow-up-timing skill with application.json in the current folder and --as-of 2026-12-08. Run its bundled plan_follow_up.py once and return the complete output verbatim, without a code fence or introduction. If you need to inspect a file, use Read. Use Bash only for the single python3 command that runs plan_follow_up.py.

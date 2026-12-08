@@ -1,0 +1,90 @@
+{
+  "id": "skill-comparison",
+  "title": "Job Application Follow-Up Email",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Draft a follow-up for my Product Analyst application and tell me when to send it.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "follow-up-email-writer"
+    },
+    {
+      "type": "code",
+      "text": "Follow-up on my Product Analyst application"
+    },
+    {
+      "type": "skill",
+      "name": "follow-up-timing"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Suggested date",
+          "right": "2026-12-08",
+          "kind": "good"
+        },
+        {
+          "text": "Final check-in if unanswered",
+          "right": "2026-12-15",
+          "kind": "info"
+        }
+      ]
+    }
+  ],
+  "left_footer": "You review the draft, timing and recipient.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Pro",
+  "resume": "Example_Analyst_Resume.pdf",
+  "daily_limit": 10,
+  "jobs": [
+    {
+      "title": "Product Data Analyst",
+      "company": "Stripe",
+      "where": "New York · Hybrid",
+      "score": 96,
+      "logo": "stripe"
+    },
+    {
+      "title": "Analytics Specialist",
+      "company": "Spotify",
+      "where": "New York · Hybrid",
+      "score": 92,
+      "logo": "spotify"
+    },
+    {
+      "title": "Reporting Analyst",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 87,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Easy Apply matches to review",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Tau submits the Easy Apply jobs you approve.",
+  "evidence": "Left summarizes examples/follow-up-email.md and examples/follow-up-timing.md. The conditional final date assumes the first email was sent 2026-12-08 and the role stays open. Right: approval workflow verified at get-tau.com/linkedin-easy-apply-automation and daily cap at get-tau.com/pricing on 2026-12-08. Jobs, scores and approvals are illustrative.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Job Application Follow-Up Email",
+    "sub": "Draft a short message and choose a check-in date.",
+    "chips": [
+      "follow-up-email-writer",
+      "follow-up-timing"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

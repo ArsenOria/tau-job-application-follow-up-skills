@@ -1,0 +1,13 @@
+{
+  "should_trigger": [
+    "I already applied on December 1. When should I check in about that role?",
+    "I interviewed yesterday and was promised an update next week. When should I send a thank-you and a status check?",
+    "My first status email got no reply and this role is still open. When is a reasonable final check-in?",
+    "When should I ask for more time before this written offer deadline?"
+  ],
+  "should_not_trigger": [
+    "Which applications in my CSV tracker are due for a follow-up?",
+    "Draft a cold introductory email to a new hiring manager.",
+    "Write the body of my job application follow-up email."
+  ]
+}

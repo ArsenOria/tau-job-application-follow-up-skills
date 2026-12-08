@@ -1,0 +1,9 @@
+{
+  "script": "skills/follow-up-timing/scripts/plan_follow_up.py",
+  "args": [
+    "application.json",
+    "--as-of",
+    "2026-12-08"
+  ],
+  "expected": "expected.md"
+}
